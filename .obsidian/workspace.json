@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "349d16b1f2113b3b",
+        "id": "1a959ba73596144c",
         "type": "tabs",
         "children": [
           {
-            "id": "8357087b0e81e102",
+            "id": "687f74d81607d2dd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05-知光/对象存储 storage/OSS存储.md",
-                "mode": "preview",
+                "file": "其他/UC-Mamba-ST-Pool2架构报告 1.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "OSS存储"
+              "title": "UC-Mamba-ST-Pool2架构报告 1"
             }
           }
         ]
@@ -78,12 +78,26 @@
               "icon": "lucide-bookmark",
               "title": "书签"
             }
+          },
+          {
+            "id": "1520960a549700cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00-个人数字档案/简历.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "简历"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 205.5
+    "width": 220.83334350585938
   },
   "right": {
     "id": "fa210e970d86eeb2",
@@ -189,49 +203,49 @@
       "bases:新建数据库": false
     }
   },
-  "active": "71a7ddd6339669d4",
+  "active": "687f74d81607d2dd",
   "lastOpenFiles": [
-    "07-Agent/RAG企业知识库/分块策略：滑动窗口和动态感知.md",
-    "07-Agent/RAG企业知识库/文档解析.md",
-    "05-知光/计数系统（点赞收藏）/实现方法 v1.md",
-    "05-知光/知文/雪花算法 ID 生成器.md",
-    "05-知光/知光系统核心实现链路复习.md",
-    "05-知光/其他记录.md",
-    "05-知光/思路.md",
-    "05-知光/面试记录.md",
-    "05-知光/个人资料 profile/更新 profile.md",
-    "02-Java后端学习笔记/消息队列/RabbitMQ.md",
-    "02-Java后端学习笔记/Redis/手写实现Redis分布式锁 + Redisson原理与最佳实践.md",
-    "02-Java后端学习笔记/Redis/CAS乐观锁和悲观锁.md",
-    "02-Java后端学习笔记/Redis/Redis实现全局ID生成器.md",
-    "02-Java后端学习笔记/Redis/基于Session和Redis实现登录对比.md",
-    "02-Java后端学习笔记/Redis/Redis 基础.md",
-    "02-Java后端学习笔记/Java web/SpringBoot原理.md",
-    "02-Java后端学习笔记/Java web/AOP.md",
-    "02-Java后端学习笔记/Java web/Web基础-分层解耦.md",
-    "02-Java后端学习笔记/Java web/MyBatis.md",
-    "02-Java后端学习笔记/Java web/Http协议.md",
-    "07-Agent/ReAct框架.md",
-    "临时目录/RAG分块策略.md",
+    "其他/未命名.md",
+    "其他/UC-Mamba-ST-Pool2架构报告.md",
+    "其他/EXPERIMENTS_SUMMARY 1.md",
+    "其他/PROJECT_AUDIT_AND_METHOD_GUIDE.md",
+    "其他/TEMPORAL_EXPERIMENT_LOG.md",
+    "其他/STDA-DINO_conference_paper_v1.md",
+    "其他/STDA-DINO_required_experiments_checklist.md",
+    "其他/Markdown格式.md",
+    "临时目录/论文方向.md",
+    "03-Agent学习笔记/RAG分块策略.md",
+    "临时目录/vid数据集外部结果.md",
+    "临时目录/创新思路.md",
+    "临时目录/阶段7.md",
     "临时目录/培训记录.md",
-    "07-Agent/RAG企业知识库",
-    "08-Souler",
+    "03-Agent学习笔记/Agent评测.md",
+    "05-实习记录/2026-12-1.md",
+    "05-实习记录",
+    "深度学习代码笔记/架构总结与时序策略创新.md",
+    "深度学习代码笔记/videomamba_dino.py.md",
+    "深度学习代码笔记/dino_detr.py.md",
+    "深度学习代码笔记/uavdt_detr.py.md",
+    "04-Souler/有感.md",
+    "04-Souler/体验不是重复，而是创造深度（26-428）.md",
+    "04-Prompt/yourself.md",
+    "04-Prompt/提示词.md",
+    "04-Prompt/算法笔记标准格式.md",
+    "04-Prompt/AI理解个人画像启动上下文.md",
+    "未命名.canvas",
+    "03-Agent学习笔记/项目-RAG企业知识库",
+    "04-Souler",
     "08-souler",
     "新建文件夹",
-    "07-Agent",
-    "00-个人数字档案/Main.md",
-    "其他/未命名.md",
-    "00-个人数字档案/用户画像更新原则.md",
+    "03-Agent学习笔记",
     "06-VibeCoding",
     "02-Java后端学习笔记/SpringAi",
     "02-Java后端学习笔记/408基础",
     "02-Java后端学习笔记/Java底层",
-    "02-Java后端学习笔记/消息队列",
     "05-知光/未命名.canvas",
     "04-Java学习笔记/未命名.canvas",
     "04-Java学习笔记/Java项目/未命名.canvas",
     "未命名 1.canvas",
-    "未命名.canvas",
     "CodeStudy/未命名.canvas",
     "Pasted image 20260327161057.png",
     "Pasted image 20260327161314.png"

@@ -1,4 +1,6 @@
 {
-  "accentColor": "#28afa6",
-  "theme": "obsidian"
+  "accentColor": "#3ebbb3",
+  "theme": "moonstone",
+  "baseFontSizeAction": true,
+  "showRibbon": true
 }
